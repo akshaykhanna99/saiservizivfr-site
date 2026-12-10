@@ -1,0 +1,184 @@
+/* Sai Servizi - static copy of the former Wix site.
+   Desktop (>=1001px) matches the original 980px layout; below that it reflows. */
+
+:root {
+  --navy: #00305b;
+  --gold: #e0a307;
+  --grey-title: #d4d4d4;
+  --btn: #0f4c85;
+  --sans: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --futura: "Jost", "Futura", "Century Gothic", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: #fff;
+  color: #000;
+  font-family: var(--sans);
+  -webkit-text-size-adjust: 100%;
+}
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-decoration: none; }
+ul { margin: 0; }
+h1, h2, h3, p { margin: 0; font-weight: 400; }
+[hidden] { display: none !important; }
+
+.wrap { position: relative; width: 980px; max-width: 100%; margin: 0 auto; }
+
+/* ---------- header ---------- */
+.site-header { background: #fff; }
+.header-bar { height: 125px; }
+.nav { position: absolute; left: 8px; top: 70px; display: flex; }
+.nav a {
+  display: block;
+  padding: 13px 27px 9px;
+  margin-right: 7px;
+  font: 400 16px/19px var(--sans);
+  letter-spacing: 1.6px;
+  color: #000;
+  border-bottom: 2px solid transparent;
+}
+.nav a.active { border-bottom-color: #000; }
+.nav a:hover { border-bottom-color: #000; }
+.logo-mark { position: absolute; left: 453px; top: 13px; }
+.logo-mark img { width: 73px; height: 60px; }
+.hc {
+  position: absolute; top: 83px;
+  display: flex; align-items: center; gap: 13px;
+  font-family: "Noticia Text", Georgia, serif;
+  color: var(--navy);
+}
+.hc img { flex: none; }
+.hc-mail { left: 599px; height: 24px; font-size: 14px; }
+.hc-tel  { left: 841px; height: 23px; font-size: 16px; }
+
+/* ---------- brand ---------- */
+.brand { height: 210px; padding: 40px 0 0 10px; text-align: center; }
+.brand img { width: 546px; height: 116px; margin: 0 auto; }
+.brand p {
+  margin-top: 0;
+  font: 700 15px/18px "Raleway", Arial, sans-serif;
+  color: var(--navy);
+}
+
+/* ---------- 730 promo ---------- */
+.promo { background: var(--navy); height: 245px; color: #fff; }
+.promo .wrap, .promo-grid { height: 245px; }
+.promo-730 span { position: absolute; display: block; white-space: nowrap; font-family: var(--sans); }
+.p-small { left: 50px; top: 26px; font-weight: 700; font-size: 19px; line-height: 24px; letter-spacing: .95px; }
+.p-big   { left: 126px; top: 24px; font-weight: 300; font-size: 114px; line-height: 141px; letter-spacing: 5.7px; }
+.p-price { left: 50px; top: 168px; font-weight: 700; font-size: 18px; line-height: 23px; letter-spacing: .9px; }
+.promo-text {
+  position: absolute; left: 427px; top: 74px; width: 570px;
+  font: 400 29px/29px var(--sans);
+  letter-spacing: 1.45px;
+  color: #dbdbdb;
+}
+.promo-text b { color: #fff; font-weight: 700; }
+
+/* ---------- SALP ---------- */
+.salp { position: relative; height: 279px; background: #fff; overflow: hidden; }
+.salp-grey { position: absolute; top: 0; bottom: 0; left: 0; width: calc(50% + 133px); background: rgba(211, 211, 211, .4); }
+.salp-grid { height: 279px; }
+.salp-text { position: absolute; left: 50px; top: 73px; width: 490px; color: var(--navy); }
+.salp-lead { font: 400 29px/29px var(--sans); letter-spacing: 1.45px; }
+.salp-lead b { font-weight: 700; }
+.salp-tag { margin-top: 29px; font: 400 22px/28px var(--sans); letter-spacing: 1.34px; }
+.salp-logo { position: absolute; left: 696px; top: 78px; width: 238px; height: 121px; }
+
+/* ---------- strips and sections ---------- */
+.strip { background: var(--navy); }
+.strip-a { height: 40px; }
+.strip-b { height: 31px; margin-top: 10px; }
+
+.section-title {
+  text-align: center;
+  font: 700 46px/54px var(--sans);
+  letter-spacing: 6.9px;
+  color: var(--grey-title);
+}
+
+.servizi { margin-top: 1px; height: 501px; background: #fafafa; padding-top: 55px; }
+.lists { display: flex; margin-top: 50px; font-family: "Open Sans", Arial, sans-serif; font-size: 20px; line-height: 27px; color: var(--navy); }
+.lists ul { padding: 0 0 0 26px; }
+.col-1 { margin-left: 20px; width: 326px; }
+.col-2 { width: 315px; }
+.col-3 { width: 319px; padding-right: 11px; }
+.col-3 h3 { font: 700 27px/31px "Raleway", Arial, sans-serif; color: var(--gold); }
+.col-3 ul { margin-top: 9px; padding-left: 36px; }
+
+.contatti { margin-top: 9px; background: #fcfcfc; padding-bottom: 80px; }
+.contatti .section-title { padding-top: 63px; }
+.cards { display: flex; margin-top: 40px; height: 279px; }
+.card { height: 279px; padding-top: 42px; text-align: center; font-family: "Caudex", Georgia, serif; }
+.card img { margin: 0 auto; }
+.card-mail { width: 334px; background: #f0f0f0; }
+.card-tel  { width: 323px; background: var(--navy); color: #fff; }
+.card-addr { width: 323px; background: var(--gold); color: #fff; }
+.card-mail a { display: block; margin-top: 23px; font-size: 16px; line-height: 25.6px; letter-spacing: 1.6px; color: #000; }
+.card-tel p { margin-top: 23px; font-weight: 700; font-size: 16px; line-height: 27px; letter-spacing: 1.6px; }
+.card-addr .addr { margin: 24px 28px 0; font-weight: 700; font-size: 18px; line-height: 23.5px; }
+.card-addr .hours { margin: 11px 0 0 28px; text-align: left; font-weight: 700; font-size: 17px; line-height: 22px; }
+.card-addr .hours span { color: #fafafa; }
+
+.site-footer { height: 65px; padding-top: 38px; text-align: center; font: 400 14px/19px "Open Sans", Arial, sans-serif; color: var(--btn); }
+
+/* ---------- below desktop: reflow ---------- */
+@media (max-width: 1000px) {
+  .wrap { width: 100%; padding: 0 20px; }
+
+  .site-header { position: static; }
+  .header-bar { height: auto; display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 4px 24px; padding: 12px 20px; }
+  .logo-mark { position: static; order: -1; width: 100%; display: flex; justify-content: center; }
+  .nav, .hc { position: static; }
+  .nav a { padding: 8px 14px 6px; margin: 0; }
+  .header-contacts { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 22px; width: 100%; }
+  .hc { height: auto; }
+
+  .brand { height: auto; padding: 24px 20px 30px; }
+  .brand img { width: min(546px, 100%); height: auto; left: 0; }
+  .brand p { left: 0; margin-top: 6px; }
+
+  .promo, .promo .wrap, .promo-grid { height: auto; }
+  .promo-grid { padding: 28px 20px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px 40px; }
+  .promo-730 { position: relative; width: 250px; height: 175px; flex: none; }
+  .promo-text { position: static; width: auto; max-width: 520px; font-size: 24px; line-height: 28px; letter-spacing: 1.2px; }
+
+  .salp { height: auto; overflow: visible; }
+  .salp-grey { width: 100%; bottom: auto; height: calc(100% - 160px); }
+  .salp-grid { height: auto; padding: 32px 20px; display: flex; flex-direction: column; align-items: center; gap: 28px; }
+  .salp-text { position: static; width: auto; max-width: 520px; }
+  .salp-lead { font-size: 24px; line-height: 28px; letter-spacing: 1.2px; }
+  .salp-tag { margin-top: 20px; font-size: 20px; }
+  .salp-logo { position: static; }
+
+  .strip-a { height: 28px; }
+  .strip-b { height: 24px; }
+  .servizi { height: auto; padding: 36px 0 40px; }
+  .section-title { font-size: 34px; line-height: 40px; letter-spacing: 5px; }
+  .lists { flex-direction: column; margin-top: 28px; gap: 20px; padding: 0 20px; }
+  .col-1, .col-2, .col-3 { width: auto; margin: 0; padding-right: 0; }
+  .lists ul { padding-left: 26px; }
+  .col-3 ul { padding-left: 26px; }
+
+  .contatti { padding-bottom: 32px; }
+  .contatti .section-title { padding-top: 40px; }
+  .cards { flex-direction: column; height: auto; margin-top: 30px; padding: 0; }
+  .card, .card-mail, .card-tel, .card-addr { width: 100%; height: auto; padding: 32px 20px; }
+  .card-addr .addr, .card-addr .hours { margin-left: auto; margin-right: auto; max-width: 320px; }
+  .card-addr .addr { margin-top: 20px; }
+  .card-addr .hours { margin-top: 12px; }
+
+
+  .site-footer { height: auto; padding: 28px 20px; }
+}
+
+@media (max-width: 560px) {
+  .nav a { font-size: 14px; letter-spacing: 1.2px; padding: 8px 10px 6px; }
+  .promo-text, .salp-lead { font-size: 21px; line-height: 26px; }
+  .p-big { font-size: 96px; }
+  .col-3 h3 { font-size: 22px; }
+  .lists { font-size: 18px; }
+}
